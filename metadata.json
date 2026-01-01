@@ -1,0 +1,5 @@
+{
+  "name": "Visual Styling Playground",
+  "description": "A high-performance web-based playground for real-time HTML/CSS stylization with Click-to-Select interaction, Monaco editor integration, and visual property controls.",
+  "requestFramePermissions": []
+}
